@@ -1,17 +1,25 @@
 # Smart Alarm Pro
 
-A Python-based smart alarm system using OS concepts like multithreading and file management.
+## 📌 Description
+Smart Alarm Pro is a Python-based application that demonstrates Operating System concepts like multithreading, file handling, and process management.
 
-## Features
-- Custom ringtone
-- Alarm analytics
-- Snooze option
-- Theme toggle
-- SQLite database
+## 🚀 Features
+- ⏰ Smart alarm system
+- 🎵 Custom ringtone support
+- 📊 Alarm analytics
+- 😴 Snooze functionality
+- 🌙 Dark/Light theme toggle
 
-## How to Run
+## 🛠 Technologies Used
+- Python
+- Tkinter
+- SQLite
+- Threading
+
+## ▶️ How to Run
 1. Install Python
-2. Run: python main.py
+2. Run the program:
+   python main.py
 
-## Author
-Akshay
+## 👨‍💻 Author
+Akshay Domale
