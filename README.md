@@ -22,4 +22,4 @@ Smart Alarm Pro is a Python-based application that demonstrates Operating System
    python main.py
 
 ## 👨‍💻 Author
-Akshay Domale
+   Akshay Domale
