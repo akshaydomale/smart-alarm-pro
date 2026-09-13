@@ -8,7 +8,7 @@ Smart Alarm Pro is a Python-based application that demonstrates Operating System
 - 🎵 Custom ringtone support
 - 📊 Alarm analytics
 - 😴 Snooze functionality
-- 🌙 Dark/Light theme toggle
+- 🌙 Dark/Light theme toggle 
 
 ## 🛠 Technologies Used
 - Python
